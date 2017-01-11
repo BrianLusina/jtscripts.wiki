@@ -29,6 +29,8 @@ logIt
 ;
 ```
 
+\`\`\`
+
 JavaScript
 
 ### Gotchas
@@ -78,7 +80,7 @@ varInFunction
 
 JavaScript
 
-Blocks like if statements and for loops do_not_create a new scope \(this is also true of Python and recent versions of Ruby, but untrue of Java and C\):
+Blocks like if statements and for loops do\_not\_create a new scope \(this is also true of Python and recent versions of Ruby, but untrue of Java and C\):
 
 ```
 if
@@ -107,7 +109,7 @@ varInIf
 
 JavaScript
 
-Declaration vs. assignment. A variable_declaration_simply tells the interpreter that a variable exists. By default it initializes the variable toundefined:
+Declaration vs. assignment. A variable\_declaration\_simply tells the interpreter that a variable exists. By default it initializes the variable toundefined:
 
 ```
 var
@@ -126,7 +128,7 @@ unicorn
 
 JavaScript
 
-A variable_assignment_assigns a value to the variable:
+A variable\_assignment\_assigns a value to the variable:
 
 ```
 unicorn 
@@ -137,7 +139,7 @@ unicorn
 
 JavaScript
 
-We can both_declare_and_assign_in the same line:
+We can both\_declare\_and\_assign\_in the same line:
 
 ```
 var
@@ -149,7 +151,7 @@ var
 
 JavaScript
 
-Hoisting. In Javascript, variable_declarations_are "hoisted" to the top of the current scope. Variable_assignments_, however, are not.
+Hoisting. In Javascript, variable_declarations\_are "hoisted" to the top of the current scope. Variable\_assignments_, however, are not.
 
 So returning to the original problem:
 
